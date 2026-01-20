@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowMetrics - Turn Data Into Decisions, Instantly | Real-Time Analytics SaaS</title>
+  <meta name="description" content="The fastest way for teams to track, analyze, and act on what matters. Real-time insights without the complexity. 14-day free trial, no credit card required.">
+  <meta name="keywords" content="analytics, real-time analytics, SaaS, dashboard, data visualization, team collaboration">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourportfolio.com/product-launch-demo.html">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourportfolio.com/product-launch-demo.html">
+  <meta property="og:title" content="FlowMetrics - Real-Time Analytics Made Simple">
+  <meta property="og:description" content="Track what matters, act faster, grow smarter. Built for modern teams.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FlowMetrics - Real-Time Analytics Made Simple">
+  <meta name="twitter:description" content="Track what matters, act faster, grow smarter. Built for modern teams.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" as="style">
+  
+  <!-- Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/product-launch.css">
+  
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FlowMetrics",
+    "applicationCategory": "BusinessApplication",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "1200"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "priceValidUntil": "2025-12-31",
+      "availability": "https://schema.org/InStock",
+      "description": "14-day free trial, no credit card required"
+    },
+    "description": "Real-time analytics platform for teams. Track what matters, act faster, grow smarter.",
+    "operatingSystem": "Web, iOS, Android",
+    "screenshot": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+  }
+  </script>
+
+  <style>
+    /* ==============================================
+       PRODUCT LAUNCH DEMO - INLINE CRITICAL STYLES
+       (Non-critical styles moved to product-launch.css)
+       ============================================== */
+    
+    /* CSS Custom Properties - Animation Config */
+    :root {
+      --timing-fast: 150ms;
+      --timing-base: 300ms;
+      --timing-slow: 500ms;
+      --easing-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+      --easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+    
+    /* Skip to Content - Accessibility */
+    .skip-to-content {
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10000;
+      padding: 1rem 2rem;
+      background: var(--accent);
+      color: var(--bg-strong);
+      font-weight: 600;
+      border-radius: var(--radius);
+      text-decoration: none;
+      transition: top var(--timing-base) var(--easing-smooth);
+    }
+    
+    .skip-to-content:focus {
+      top: 1rem;
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+    
+    /* Visually Hidden (Screen Reader Only) */
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+    
+    /* Focus Visible Styles - Keyboard Navigation */
+    *:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    
+    .btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+    
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      
+      .skip-to-content:focus {
+        transition: none;
+      }
+    }
+    
+    /* Product-Specific Styles */
+    .product-hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .product-badge {
+      margin-bottom: 1.25rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 1.25rem;
+      background: linear-gradient(135deg, 
+        rgba(123, 216, 255, 0.15),
+        rgba(123, 216, 255, 0.08)
+      );
+      border: 1px solid var(--border-accent);
+      border-radius: 999px;
+      color: var(--accent);
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      box-shadow: 0 4px 12px rgba(123, 216, 255, 0.15),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+      transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .product-badge::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(123, 216, 255, 0.2),
+        transparent
+      );
+      transform: translateX(-100%);
+      animation: shimmer 3s ease-in-out infinite;
+    }
+    
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      50%, 100% { transform: translateX(100%); }
+    }
+    
+    .product-badge:hover {
+      border-color: var(--accent);
+      box-shadow: 0 6px 20px rgba(123, 216, 255, 0.25),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.15);
+      transform: translateY(-2px);
+    }
+    
+    .product-badge .pulse-dot {
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      position: relative;
+      box-shadow: 0 0 0 0 rgba(123, 216, 255, 0.7);
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    .product-badge .pulse-dot::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      animation: ripple 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { 
+        box-shadow: 0 0 0 0 rgba(123, 216, 255, 0.7);
+      }
+      50% { 
+        box-shadow: 0 0 0 8px rgba(123, 216, 255, 0);
+      }
+    }
+    
+    @keyframes ripple {
+      0% {
+        transform: scale(0.8);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1.8);
+        opacity: 0;
+      }
+    }
+    
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    
+    .trust-bar {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+    
+    .product-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-xl), var(--glow-accent);
+      border: 1px solid var(--border-accent);
+    }
+    
+    .product-visual img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .floating-card {
+      position: absolute;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow-lg);
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .floating-card.card-1 {
+      top: 10%;
+      left: -5%;
+      animation-delay: 0s;
+    }
+    
+    .floating-card.card-2 {
+      bottom: 15%;
+      right: -5%;
+      animation-delay: 1s;
+    }
+    
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    
+    .problem-item {
+      padding: 1.5rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: all 300ms ease;
+    }
+    
+    .problem-item:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md), var(--glow-accent);
+    }
+    
+    .problem-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--soft);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .feature-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    
+    .feature-item {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+    
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      background: var(--gradient-accent);
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.75rem;
+      box-shadow: var(--shadow-sm), var(--glow-accent);
+    }
+    
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      position: relative;
+    }
+    
+    .step-item {
+      text-align: center;
+      position: relative;
+    }
+    
+    .step-number {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 1.5rem;
+      background: var(--gradient-accent);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--bg-strong);
+      box-shadow: var(--shadow-md), var(--glow-accent);
+    }
+    
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    
+    .cta-box {
+      background: var(--gradient-panel);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-xl), var(--glow-accent);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .cta-box::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, var(--accent-soft), transparent 70%);
+      opacity: 0.5;
+    }
+    
+    /* Desktop enhancements */
+    @media (min-width: 1200px) {
+      .product-badge {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9375rem;
+        gap: 0.85rem;
+      }
+      
+      .product-badge .pulse-dot {
+        width: 11px;
+        height: 11px;
+      }
+    }
+    
+    @media (min-width: 769px) and (max-width: 1199px) {
+      .product-badge {
+        padding: 0.7rem 1.35rem;
+        font-size: 0.875rem;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .product-hero {
+        min-height: auto;
+        padding-top: 4rem;
+      }
+      
+      .product-badge {
+        margin-bottom: 1rem;
+        padding: 0.55rem 1rem;
+        font-size: 0.8125rem;
+        gap: 0.65rem;
+      }
+      
+      .product-badge .pulse-dot {
+        width: 9px;
+        height: 9px;
+      }
+      
+      .cta-group {
+        flex-direction: column;
+        width: 100%;
+      }
+      
+      .cta-group .btn {
+        width: 100%;
+      }
+      
+      .trust-bar {
+        gap: 1rem;
+      }
+      
+      .floating-card {
+        display: none;
+      }
+    }
+  </style>
+  
+  <script>
+    document.documentElement.classList.add('theme-preload');
+  </script>
+</head>
+<body class="bg-base text-body">
+  <!-- Skip to Content (Accessibility) -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- Animated Background -->
+  <div class="animated-bg" aria-hidden="true">
+    <div class="gradient-layer layer-1"></div>
+    <div class="gradient-layer layer-2"></div>
+    <div class="gradient-layer layer-3"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+    <span id="scrollProgress"></span>
+  </div>
+
+  <!-- Enhanced Navigation with Glassmorphism -->
+  <nav class="enhanced-nav" id="topNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-wrapper">
+      <!-- Logo with Icon -->
+      <a class="brand-logo" href="index.html" aria-label="FlowMetrics - Back to Portfolio">
+        <div class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="url(#logoGradient)"/>
+            <path d="M12 18L16 22L24 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="18" r="14" stroke="white" stroke-width="1" opacity="0.2" fill="none"/>
+            <defs>
+              <linearGradient id="logoGradient" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" style="stop-color:rgb(123, 216, 255);stop-opacity:1" />
+                <stop offset="100%" style="stop-color:rgb(99, 179, 237);stop-opacity:1" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">FlowMetrics</span>
+          <span class="logo-tagline">Real-Time Analytics</span>
+        </div>
+      </a>
+      
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="nav-content" id="navMenu">
+        <ul class="nav-list" id="navLinks" role="menubar">
+          <li role="none">
+            <a class="nav-item" href="#features" role="menuitem" data-section="features">
+              <span class="nav-text">Features</span>
+              <span class="nav-indicator"></span>
+            </a>
+          </li>
+          <li role="none">
+            <a class="nav-item" href="#how-it-works" role="menuitem" data-section="how-it-works">
+              <span class="nav-text">How It Works</span>
+              <span class="nav-indicator"></span>
+            </a>
+          </li>
+          <li role="none">
+            <a class="nav-item" href="#testimonials" role="menuitem" data-section="testimonials">
+              <span class="nav-text">Testimonials</span>
+              <span class="nav-indicator"></span>
+            </a>
+          </li>
+          <li role="none">
+            <a class="nav-item" href="#get-started" role="menuitem">
+              <span class="nav-text">Pricing</span>
+              <span class="nav-indicator"></span>
+            </a>
+          </li>
+          <li role="none">
+            <a class="nav-item" href="auth/signin.html" role="menuitem">
+              <span class="nav-text">Sign In</span>
+              <span class="nav-indicator"></span>
+            </a>
+          </li>
+        </ul>
+        
+        <!-- CTA Button -->
+        <div class="nav-cta">
+          <a class="cta-button" href="auth/signup.html" aria-label="Start your free trial">
+            <span class="cta-text">Start Free Trial</span>
+            <svg class="cta-arrow" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sticky CTA Bar (appears on scroll) -->
+  <div class="sticky-cta-bar" id="stickyCta" aria-hidden="true">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-none d-md-block">
+        <span class="text-white fw-semibold">Track What Matters, Act Faster</span>
+        <span class="text-muted ms-2">→ 14-day free trial · No credit card</span>
+      </div>
+      <div class="d-flex gap-2 align-items-center">
+        <a class="btn btn-accent btn-sm rounded-pill" href="auth/signup.html">Start Free Trial</a>
+        <a class="btn btn-outline-light btn-sm rounded-pill d-none d-sm-inline-block" href="auth/signin.html">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Enhanced Hero Section -->
+    <section class="enhanced-hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-container">
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <!-- Animated Badge -->
+          <div class="hero-badge" role="status" aria-live="polite">
+            <span class="badge-glow"></span>
+            <span class="badge-pulse" aria-hidden="true"></span>
+            <span class="badge-text">Live Product Demo</span>
+            <span class="badge-shine"></span>
+          </div>
+          
+          <!-- Headline with Gradient -->
+          <h1 id="hero-heading" class="hero-headline">
+            <span class="headline-main">Turn Data Into</span>
+            <span class="headline-accent">
+              <span class="gradient-text">Decisions,</span>
+              <span class="typed-text" data-words="Instantly,Effortlessly,Intelligently"></span>
+            </span>
+          </h1>
+          
+          <!-- Enhanced Sub-Headline -->
+          <p class="hero-description">
+            The fastest way for <span class="highlight-text">product teams, marketers, and founders</span> to track, analyze, and act on what matters. Real-time insights without the complexity.
+          </p>
+          
+          <!-- Enhanced CTA Buttons -->
+          <div class="hero-actions">
+            <a class="primary-cta" href="auth/signup.html" aria-label="Start your 14-day free trial">
+              <span class="cta-content">
+                <span class="cta-label">Start Free Trial</span>
+                <span class="cta-sublabel">No credit card required</span>
+              </span>
+              <span class="cta-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </span>
+            </a>
+            
+            <a class="secondary-cta" href="app/dashboard.html" aria-label="View live dashboard demo">
+              <span class="play-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                </svg>
+              </span>
+              <span class="cta-text">View Dashboard</span>
+            </a>
+          </div>
+          
+          <!-- Enhanced Trust Indicators -->
+          <div class="hero-trust">
+            <!-- Customer Avatars -->
+            <div class="customer-avatars">
+              <div class="avatar-stack">
+                <img src="https://i.pravatar.cc/40?img=1" alt="Customer avatar" class="avatar" loading="lazy">
+                <img src="https://i.pravatar.cc/40?img=2" alt="Customer avatar" class="avatar" loading="lazy">
+                <img src="https://i.pravatar.cc/40?img=3" alt="Customer avatar" class="avatar" loading="lazy">
+                <img src="https://i.pravatar.cc/40?img=4" alt="Customer avatar" class="avatar" loading="lazy">
+                <span class="avatar-count">+1,000</span>
+              </div>
+              <div class="avatar-text">
+                <div class="rating">
+                  <span class="stars" role="img" aria-label="4.9 out of 5 stars">★★★★★</span>
+                  <span class="rating-number">4.9/5.0</span>
+                </div>
+                <p class="trust-text">Trusted by 1,200+ teams</p>
+              </div>
+            </div>
+            
+            <!-- Trust Features -->
+            <div class="trust-features">
+              <div class="trust-feature">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                </svg>
+                <span>14-day trial</span>
+              </div>
+              <div class="trust-feature">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                </svg>
+                <span>No credit card</span>
+              </div>
+              <div class="trust-feature">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                </svg>
+                <span>Cancel anytime</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Hero Visual -->
+        <div class="hero-visual">
+          <!-- Main Product Image -->
+          <div class="product-preview">
+            <div class="preview-glow"></div>
+            <div class="preview-frame">
+              <img 
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" 
+                srcset="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80 600w,
+                        https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80 900w,
+                        https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80 1200w"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                alt="FlowMetrics Dashboard showing real-time analytics and metrics" 
+                loading="eager"
+                fetchpriority="high"
+                width="1200"
+                height="675"
+                class="preview-image">
+            </div>
+          </div>
+          
+          <!-- Enhanced Floating Stats -->
+          <div class="stat-card stat-1" aria-hidden="true">
+            <div class="stat-icon">📈</div>
+            <div class="stat-content">
+              <div class="stat-value" data-value="127">0</div>
+              <div class="stat-label">% Growth</div>
+            </div>
+            <div class="stat-trend">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+                <path d="M6 2L11 7L1 7L6 2Z"/>
+              </svg>
+              <span>+23%</span>
+            </div>
+          </div>
+          
+          <div class="stat-card stat-2" aria-hidden="true">
+            <div class="stat-icon">⚡</div>
+            <div class="stat-content">
+              <div class="stat-value">Real-Time</div>
+              <div class="stat-label">Updates</div>
+            </div>
+            <div class="stat-pulse"></div>
+          </div>
+          
+          <div class="stat-card stat-3" aria-hidden="true">
+            <div class="stat-icon">🎯</div>
+            <div class="stat-content">
+              <div class="stat-value" data-value="99.9">0</div>
+              <div class="stat-label">% Uptime</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-text">Scroll to explore</div>
+        <div class="scroll-arrow">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof - Early Placement -->
+    <section class="py-5 bg-elevated border-top border-light-subtle" aria-label="Trusted by leading companies">
+      <div class="container">
+        <div class="text-center mb-4 reveal">
+          <p class="text-muted mb-3">Trusted by teams at</p>
+          <ul class="d-flex justify-content-center flex-wrap gap-4 align-items-center list-unstyled mb-0" role="list">
+            <li><span class="logo-pill">TechCorp</span></li>
+            <li><span class="logo-pill">DataFlow Inc</span></li>
+            <li><span class="logo-pill">MetricsLab</span></li>
+            <li><span class="logo-pill">Insights Pro</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem → Solution Section -->
+    <section class="py-5 py-lg-6 container" id="problem" aria-labelledby="problem-heading">
+      <div class="text-center mb-5 reveal">
+        <span class="badge rounded-pill bg-soft text-accent mb-3">The Challenge</span>
+        <h2 id="problem-heading" class="display-5 fw-bold text-white mb-3">
+          Stop Wrestling With <span class="text-accent">Complicated Tools</span>
+        </h2>
+        <p class="fs-5 text-secondary mb-0 mx-auto" style="max-width: 700px;">
+          Most analytics platforms are either too complex or too simple. You need something that just works.
+        </p>
+      </div>
+
+      <div class="problem-grid reveal delay-1">
+        <article class="problem-item">
+          <div class="problem-icon" aria-hidden="true">😓</div>
+          <h3 class="text-white mb-2 h5">Too Much Complexity</h3>
+          <p class="text-muted mb-0 small">Endless configurations, steep learning curves, and features you'll never use.</p>
+        </article>
+        <article class="problem-item">
+          <div class="problem-icon" aria-hidden="true">⏱️</div>
+          <h3 class="text-white mb-2 h5">Delayed Insights</h3>
+          <p class="text-muted mb-0 small">Waiting hours for reports when you need answers now to make decisions.</p>
+        </article>
+        <article class="problem-item">
+          <div class="problem-icon" aria-hidden="true">💸</div>
+          <h3 class="text-white mb-2 h5">Enterprise Pricing</h3>
+          <p class="text-muted mb-0 small">Paying thousands per month for tools designed for Fortune 500 companies.</p>
+        </article>
+      </div>
+
+      <!-- Solution -->
+      <div class="text-center mt-5 pt-5 reveal">
+        <span class="badge badge-impact mb-3">The Solution</span>
+        <h2 id="solution-heading" class="display-6 fw-bold text-white mb-3">
+          Simple, Fast, Affordable Analytics
+        </h2>
+        <p class="fs-5 text-secondary mb-0 mx-auto" style="max-width: 700px;">
+          FlowMetrics gives you real-time insights in minutes, not hours. Track what matters, act faster, grow smarter.
+        </p>
+      </div>
+    </section>
+
+    <!-- Features & Benefits Section -->
+    <section class="py-5 py-lg-6 bg-elevated border-top border-light-subtle" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="text-center mb-5 reveal">
+          <span class="badge rounded-pill bg-soft text-accent mb-3">Features</span>
+          <h2 id="features-heading" class="display-5 fw-bold text-white mb-3">
+            Everything You Need, <span class="accent-underline">Nothing You Don't</span>
+          </h2>
+        </header>
+
+        <div class="feature-list" role="list">
+          <article class="feature-item reveal" role="listitem">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <div>
+              <h3 class="text-white mb-2 h4">Real-Time Data Streaming</h3>
+              <p class="text-secondary mb-0">See what's happening <strong class="text-white">right now</strong>. No delays, no batch processing. Your data updates live as events happen.</p>
+            </div>
+          </article>
+
+          <article class="feature-item reveal delay-1" role="listitem">
+            <div class="feature-icon" aria-hidden="true">📊</div>
+            <div>
+              <h3 class="text-white mb-2 h4">Beautiful Visualizations</h3>
+              <p class="text-secondary mb-0">Turn complex data into <strong class="text-white">clear insights</strong>. Interactive charts, graphs, and dashboards that actually make sense.</p>
+            </div>
+          </article>
+
+          <article class="feature-item reveal delay-2" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🔔</div>
+            <div>
+              <h3 class="text-white mb-2 h4">Smart Alerts</h3>
+              <p class="text-secondary mb-0">Never miss what matters. Set custom alerts for any metric and get <strong class="text-white">notified instantly</strong> via email, Slack, or SMS.</p>
+            </div>
+          </article>
+
+          <article class="feature-item reveal delay-3" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🔗</div>
+            <div>
+              <h3 class="text-white mb-2 h4">One-Click Integrations</h3>
+              <p class="text-secondary mb-0">Connect your <strong class="text-white">entire stack</strong> in minutes. Works with Stripe, Shopify, Google Analytics, and 50+ other tools.</p>
+            </div>
+          </article>
+
+          <article class="feature-item reveal delay-4" role="listitem">
+            <div class="feature-icon" aria-hidden="true">👥</div>
+            <div>
+              <h3 class="text-white mb-2 h4">Team Collaboration</h3>
+              <p class="text-secondary mb-0">Share dashboards, add comments, and <strong class="text-white">work together</strong>. Everyone stays on the same page.</p>
+            </div>
+          </article>
+
+          <article class="feature-item reveal delay-5" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🔒</div>
+            <div>
+              <h3 class="text-white mb-2 h4">Enterprise-Grade Security</h3>
+              <p class="text-secondary mb-0">Bank-level encryption, SOC 2 compliant, and <strong class="text-white">GDPR ready</strong>. Your data is safe with us.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-5 py-lg-6 container" id="how-it-works" aria-labelledby="how-it-works-heading">
+      <header class="text-center mb-5 reveal">
+        <span class="badge rounded-pill bg-soft text-accent mb-3">How It Works</span>
+        <h2 id="how-it-works-heading" class="display-5 fw-bold text-white mb-3">
+          Get Started in <span class="accent-underline">3 Simple Steps</span>
+        </h2>
+        <p class="fs-5 text-secondary mb-0">No complex setup. No long onboarding. Start tracking in minutes.</p>
+      </header>
+
+      <ol class="step-grid" role="list">
+        <li class="step-item reveal">
+          <div class="step-number" aria-hidden="true">1</div>
+          <h3 class="text-white mb-2 h5">Connect Your Data</h3>
+          <p class="text-muted mb-0">Choose from 50+ integrations or use our API. Setup takes under 5 minutes.</p>
+        </li>
+        <li class="step-item reveal delay-1">
+          <div class="step-number" aria-hidden="true">2</div>
+          <h3 class="text-white mb-2 h5">Customize Your Dashboard</h3>
+          <p class="text-muted mb-0">Drag and drop the metrics that matter. Create the perfect view for your team.</p>
+        </li>
+        <li class="step-item reveal delay-2">
+          <div class="step-number" aria-hidden="true">3</div>
+          <h3 class="text-white mb-2 h5">Act on Insights</h3>
+          <p class="text-muted mb-0">See trends, spot opportunities, and make data-driven decisions instantly.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 py-lg-6 bg-elevated border-top border-light-subtle" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="text-center mb-5 reveal">
+          <span class="badge rounded-pill bg-soft text-accent mb-3">Testimonials</span>
+          <h2 id="testimonials-heading" class="display-5 fw-bold text-white mb-3">
+            Loved by Teams <span class="text-accent">Worldwide</span>
+          </h2>
+        </header>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <div class="mb-3" role="img" aria-label="5 out of 5 stars">
+              <span class="text-warning" aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="quote text-white mb-3">
+              <p class="mb-0">"FlowMetrics cut our reporting time from hours to minutes. The real-time dashboards are a game-changer for our decision-making."</p>
+            </blockquote>
+            <footer class="d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-white fw-semibold mb-0">Sarah Johnson</p>
+                <p class="text-muted small mb-0">VP of Analytics · TechCorp</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card featured reveal delay-1">
+            <div class="mb-3" role="img" aria-label="5 out of 5 stars">
+              <span class="text-warning" aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="quote text-white mb-3">
+              <p class="mb-0">"Finally, an analytics tool that doesn't require a PhD to use. Our entire team was up and running in a day."</p>
+            </blockquote>
+            <footer class="d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-white fw-semibold mb-0">Michael Chen</p>
+                <p class="text-muted small mb-0">CEO · DataFlow Inc</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal delay-2">
+            <div class="mb-3" role="img" aria-label="5 out of 5 stars">
+              <span class="text-warning" aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="quote text-white mb-3">
+              <p class="mb-0">"The pricing is unbeatable. We get enterprise features at a fraction of what we paid for our old tool."</p>
+            </blockquote>
+            <footer class="d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-white fw-semibold mb-0">Emily Rodriguez</p>
+                <p class="text-muted small mb-0">CMO · MetricsLab</p>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-5 py-lg-6 container" id="get-started" aria-labelledby="cta-heading">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="cta-box reveal">
+            <div class="position-relative">
+              <span class="badge badge-impact mb-3" aria-hidden="true">⚡ Join 1,000+ Teams</span>
+              <h2 id="cta-heading" class="display-5 fw-bold text-white mb-3">
+                Ready to <span class="accent-underline">Track Smarter?</span>
+              </h2>
+              <p class="fs-5 text-secondary mb-4">
+                Start your 14-day free trial. No credit card required. Cancel anytime.
+              </p>
+              
+              <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-4">
+                <a class="btn btn-accent btn-lg rounded-pill px-5 py-3" href="auth/signup.html" aria-label="Start your 14-day free trial now">
+                  <span class="fw-bold">Start Free Trial <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="btn btn-outline-light btn-lg rounded-pill px-5 py-3" href="app/dashboard.html" aria-label="View live dashboard demo">
+                  View Live Demo
+                </a>
+              </div>
+
+              <ul class="list-unstyled d-flex justify-content-center gap-3 flex-wrap mb-0" role="list">
+                <li class="text-muted small">
+                  <span class="text-accent" aria-hidden="true">✓</span> Setup in 5 minutes
+                </li>
+                <li class="text-muted small" aria-hidden="true">·</li>
+                <li class="text-muted small">
+                  <span class="text-accent" aria-hidden="true">✓</span> No credit card
+                </li>
+                <li class="text-muted small" aria-hidden="true">·</li>
+                <li class="text-muted small">
+                  <span class="text-accent" aria-hidden="true">✓</span> Cancel anytime
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-enhanced border-top border-light-subtle" role="contentinfo">
+    <div class="container">
+      <!-- Main Footer Content -->
+      <div class="row g-5 py-5">
+        <!-- Brand Column -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand mb-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <div class="footer-logo-icon">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <rect width="32" height="32" rx="8" fill="url(#footerGradient)"/>
+                  <path d="M10 16L14 20L22 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <defs>
+                    <linearGradient id="footerGradient" x1="0" y1="0" x2="32" y2="32">
+                      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:var(--accent-bright);stop-opacity:0.8" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <h2 class="h5 text-white fw-bold mb-0">FlowMetrics</h2>
+            </div>
+            <p class="text-muted mb-3" style="line-height: 1.6;">Real-time analytics made simple. Track what matters, act faster, grow smarter.</p>
+            
+            <!-- Trust Badges -->
+            <div class="footer-badges d-flex flex-wrap gap-2 mb-4">
+              <span class="trust-badge" aria-label="SOC 2 Type II Certified">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0zM5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293 5.354 4.646z"/>
+                </svg>
+                SOC 2 Certified
+              </span>
+              <span class="trust-badge" aria-label="GDPR Compliant">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/>
+                </svg>
+                GDPR Ready
+              </span>
+              <span class="trust-badge" aria-label="SSL Encrypted">
+                <svg width="16" height="16" fill="var(--accent)" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M5.338 1.59a61.44 61.44 0 0 0-2.837.856.481.481 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.725 10.725 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.55.55 0 0 0 .101.025.615.615 0 0 0 .1-.025c.076-.023.174-.061.294-.118.24-.113.547-.29.893-.533a10.726 10.726 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524zM5.072.56C6.157.265 7.31 0 8 0s1.843.265 2.928.56c1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.775 11.775 0 0 1-2.517 2.453 7.159 7.159 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7.158 7.158 0 0 1-1.048-.625 11.777 11.777 0 0 1-2.517-2.453C1.928 10.487.545 7.169 1.141 2.692A1.54 1.54 0 0 1 2.185 1.43 62.456 62.456 0 0 1 5.072.56z"/>
+                </svg>
+                256-bit SSL
+              </span>
+            </div>
+            
+            <!-- Back to Portfolio Link -->
+            <nav aria-label="Breadcrumb navigation">
+              <a href="index.html" class="footer-back-link" aria-label="Return to portfolio homepage">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5H11.5z"/>
+                </svg>
+                Back to Portfolio
+              </a>
+            </nav>
+          </div>
+        </div>
+        
+        <!-- Product Links -->
+        <nav class="col-lg-2 col-md-3 col-6" aria-labelledby="footer-product">
+          <h3 id="footer-product" class="footer-heading">Product</h3>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Company Links -->
+        <nav class="col-lg-2 col-md-3 col-6" aria-labelledby="footer-company">
+          <h3 id="footer-company" class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#careers">Careers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Legal Links -->
+        <nav class="col-lg-2 col-md-3 col-6" aria-labelledby="footer-legal">
+          <h3 id="footer-legal" class="footer-heading">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms of Service</a></li>
+            <li><a href="#security">Security</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Newsletter Column -->
+        <div class="col-lg-2 col-md-3 col-6">
+          <h3 class="footer-heading">Newsletter</h3>
+          <p class="text-muted small mb-3">Get product updates</p>
+          <form id="newsletterForm" class="footer-newsletter-form" aria-label="Newsletter subscription form" novalidate>
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <div class="newsletter-input-group">
+              <input 
+                type="email" 
+                id="newsletter-email" 
+                name="email" 
+                class="newsletter-input" 
+                placeholder="your@email.com" 
+                required 
+                aria-required="true"
+                aria-describedby="newsletter-error">
+              <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+                </svg>
+              </button>
+            </div>
+            <div id="newsletter-error" class="newsletter-feedback error" role="alert"></div>
+            <div id="newsletter-success" class="newsletter-feedback success" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom border-top border-light-subtle py-4">
+        <div class="row align-items-center g-3">
+          <!-- Copyright -->
+          <div class="col-md-6 text-center text-md-start">
+            <p class="footer-copyright mb-0">
+              © 2024 FlowMetrics. All rights reserved.
+              <span class="footer-divider">·</span>
+              <span class="footer-demo-badge">Live Product Demo</span>
+            </p>
+          </div>
+          
+          <!-- Social Links & Additional Links -->
+          <div class="col-md-6">
+            <div class="d-flex justify-content-center justify-content-md-end align-items-center gap-3">
+              <!-- Social Media Links -->
+              <div class="footer-social" role="navigation" aria-label="Social media links">
+                <a href="#" class="social-link" aria-label="Follow us on Twitter">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                  </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Follow us on LinkedIn">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                  </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Follow us on GitHub">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                  </svg>
+                </a>
+              </div>
+              
+              <span class="footer-divider d-none d-md-inline">·</span>
+              
+              <!-- Additional Links -->
+              <a href="app/dashboard.html" class="footer-link-small">Dashboard</a>
+              <span class="footer-divider d-none d-sm-inline">·</span>
+              <a href="index.html" class="footer-link-small">View More Projects</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  
+  <!-- Product Launch Specific Scripts -->
+  <script>
+    // ============================================
+    // NEWSLETTER FORM VALIDATION
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const form = document.getElementById('newsletterForm');
+      const emailInput = document.getElementById('newsletter-email');
+      const errorDiv = document.getElementById('newsletter-error');
+      const successDiv = document.getElementById('newsletter-success');
+      
+      if (form && emailInput) {
+        // Real-time validation
+        emailInput.addEventListener('input', function() {
+          // Hide error on typing
+          errorDiv.style.display = 'none';
+          errorDiv.textContent = '';
+          
+          // Hide success message when user starts typing again
+          if (successDiv.textContent) {
+            successDiv.style.display = 'none';
+            successDiv.textContent = '';
+          }
+        });
+        
+        // Form submission
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          // Clear previous messages
+          errorDiv.style.display = 'none';
+          errorDiv.textContent = '';
+          successDiv.style.display = 'none';
+          successDiv.textContent = '';
+          
+          // Validate email
+          if (!emailInput.validity.valid) {
+            if (emailInput.validity.valueMissing) {
+              errorDiv.textContent = '✕ Email address is required';
+            } else if (emailInput.validity.typeMismatch) {
+              errorDiv.textContent = '✕ Please enter a valid email address';
+            }
+            errorDiv.style.display = 'block';
+            emailInput.focus();
+            
+            // Shake animation on error
+            const inputGroup = form.querySelector('.newsletter-input-group');
+            inputGroup.style.animation = 'shake 0.5s ease-in-out';
+            setTimeout(function() {
+              inputGroup.style.animation = '';
+            }, 500);
+            return;
+          }
+          
+          // Show loading state
+          const submitBtn = form.querySelector('button[type="submit"]');
+          const originalHTML = submitBtn.innerHTML;
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="2" fill="none" opacity="0.25"/><path d="M8 1a7 7 0 0 1 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" style="animation: spin 0.6s linear infinite; transform-origin: center;"/></svg>';
+          submitBtn.style.opacity = '0.7';
+          
+          // Simulate API call (replace with actual endpoint)
+          setTimeout(function() {
+            // Success
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalHTML;
+            submitBtn.style.opacity = '1';
+            
+            successDiv.textContent = '✓ Successfully subscribed!';
+            successDiv.style.display = 'block';
+            emailInput.value = '';
+            
+            // Clear success message after 5s
+            setTimeout(function() {
+              successDiv.style.display = 'none';
+              successDiv.textContent = '';
+            }, 5000);
+          }, 1500);
+        });
+      }
+    })();
+    
+    // ============================================
+    // SCROLL PROGRESS BAR
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const progressBar = document.getElementById('scrollProgress');
+      const progressContainer = document.querySelector('.scroll-progress');
+      
+      if (progressBar && progressContainer) {
+        function updateScrollProgress() {
+          const windowHeight = window.innerHeight;
+          const documentHeight = document.documentElement.scrollHeight - windowHeight;
+          const scrolled = window.scrollY;
+          const progress = (scrolled / documentHeight) * 100;
+          
+          progressBar.style.width = progress + '%';
+          progressContainer.setAttribute('aria-valuenow', Math.round(progress));
+        }
+        
+        // Throttle scroll events for performance
+        let ticking = false;
+        window.addEventListener('scroll', function() {
+          if (!ticking) {
+            window.requestAnimationFrame(function() {
+              updateScrollProgress();
+              ticking = false;
+            });
+            ticking = true;
+          }
+        });
+        
+        // Initial calculation
+        updateScrollProgress();
+      }
+    })();
+    
+    // ============================================
+    // SMOOTH SCROLL WITH OFFSET FOR FIXED NAV
+    // ============================================
+    (function() {
+      'use strict';
+      
+      // Only apply if user hasn't set reduced motion
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+          anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            
+            // Skip if href is just "#" or for bootstrap collapse/modal
+            if (href === '#' || 
+                this.hasAttribute('data-bs-toggle') || 
+                href === '#signup' || 
+                href === '#demo' ||
+                href === '#pricing' ||
+                href === '#integrations' ||
+                href === '#about' ||
+                href === '#blog' ||
+                href === '#careers' ||
+                href === '#contact' ||
+                href === '#privacy' ||
+                href === '#terms' ||
+                href === '#security') {
+              return;
+            }
+            
+            const target = document.querySelector(href);
+            if (target) {
+              e.preventDefault();
+              const navHeight = document.getElementById('topNav')?.offsetHeight || 80;
+              const targetPosition = target.getBoundingClientRect().top + window.pageYOffset;
+              const offsetPosition = targetPosition - navHeight - 20;
+              
+              window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+              });
+              
+              // Update focus for accessibility
+              target.setAttribute('tabindex', '-1');
+              target.focus();
+            }
+          });
+        });
+      }
+    })();
+    
+    // ============================================
+    // PERFORMANCE MONITORING (OPTIONAL)
+    // ============================================
+    (function() {
+      'use strict';
+      
+      // Log Core Web Vitals if available
+      if ('PerformanceObserver' in window) {
+        try {
+          // Largest Contentful Paint (LCP)
+          const lcpObserver = new PerformanceObserver(function(list) {
+            const entries = list.getEntries();
+            const lastEntry = entries[entries.length - 1];
+            console.log('LCP:', lastEntry.renderTime || lastEntry.loadTime);
+          });
+          lcpObserver.observe({ entryTypes: ['largest-contentful-paint'] });
+          
+          // First Input Delay (FID)
+          const fidObserver = new PerformanceObserver(function(list) {
+            const entries = list.getEntries();
+            entries.forEach(function(entry) {
+              console.log('FID:', entry.processingStart - entry.startTime);
+            });
+          });
+          fidObserver.observe({ entryTypes: ['first-input'] });
+        } catch (e) {
+          // Observer not supported, silently fail
+        }
+      }
+    })();
+    
+    // ============================================
+    // ENHANCED NAVIGATION
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const nav = document.getElementById('topNav');
+      const mobileToggle = document.getElementById('navToggle');
+      const navMenu = document.getElementById('navMenu');
+      const navLinks = document.querySelectorAll('.nav-item');
+      
+      // Mobile Menu Toggle
+      if (mobileToggle && navMenu) {
+        mobileToggle.addEventListener('click', function() {
+          const isExpanded = this.getAttribute('aria-expanded') === 'true';
+          this.setAttribute('aria-expanded', !isExpanded);
+          navMenu.classList.toggle('active');
+          document.body.style.overflow = isExpanded ? '' : 'hidden';
+        });
+        
+        // Close menu when clicking nav links
+        navLinks.forEach(function(link) {
+          link.addEventListener('click', function() {
+            navMenu.classList.remove('active');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+          });
+        });
+      }
+      
+      // Navbar Scroll Effect
+      if (nav) {
+        let lastScroll = 0;
+        window.addEventListener('scroll', function() {
+          const currentScroll = window.pageYOffset;
+          
+          if (currentScroll > 50) {
+            nav.classList.add('scrolled');
+          } else {
+            nav.classList.remove('scrolled');
+          }
+          
+          lastScroll = currentScroll;
+        });
+      }
+      
+      // Active Link Highlighting
+      const sections = document.querySelectorAll('section[id]');
+      
+      function highlightNavLink() {
+        const scrollY = window.pageYOffset;
+        
+        sections.forEach(function(section) {
+          const sectionHeight = section.offsetHeight;
+          const sectionTop = section.offsetTop - 100;
+          const sectionId = section.getAttribute('id');
+          const navLink = document.querySelector('.nav-item[href="#' + sectionId + '"]');
+          
+          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+            navLinks.forEach(function(link) { link.classList.remove('active'); });
+            if (navLink) navLink.classList.add('active');
+          }
+        });
+      }
+      
+      window.addEventListener('scroll', highlightNavLink);
+    })();
+    
+    // ============================================
+    // TYPING ANIMATION
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const typedElement = document.querySelector('.typed-text');
+      if (!typedElement) return;
+      
+      const words = typedElement.getAttribute('data-words').split(',');
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+      let typingSpeed = 150;
+      
+      function type() {
+        const currentWord = words[wordIndex];
+        
+        if (isDeleting) {
+          typedElement.textContent = currentWord.substring(0, charIndex - 1);
+          charIndex--;
+          typingSpeed = 75;
+        } else {
+          typedElement.textContent = currentWord.substring(0, charIndex + 1);
+          charIndex++;
+          typingSpeed = 150;
+        }
+        
+        if (!isDeleting && charIndex === currentWord.length) {
+          typingSpeed = 2000;
+          isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          wordIndex = (wordIndex + 1) % words.length;
+          typingSpeed = 500;
+        }
+        
+        setTimeout(type, typingSpeed);
+      }
+      
+      // Start typing animation after a short delay
+      setTimeout(type, 1000);
+    })();
+    
+    // ============================================
+    // COUNTER ANIMATION
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const counters = document.querySelectorAll('.stat-value[data-value]');
+      if (counters.length === 0) return;
+      
+      function animateCounter(element) {
+        const target = parseFloat(element.getAttribute('data-value'));
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+        
+        const timer = setInterval(function() {
+          current += step;
+          if (current >= target) {
+            element.textContent = target.toFixed(target % 1 === 0 ? 0 : 1);
+            clearInterval(timer);
+          } else {
+            element.textContent = current.toFixed(target % 1 === 0 ? 0 : 1);
+          }
+        }, 16);
+      }
+      
+      // Intersection Observer for counter animation
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      
+      counters.forEach(function(counter) {
+        observer.observe(counter);
+      });
+    })();
+    
+    // ============================================
+    // SMOOTH REVEAL ANIMATIONS
+    // ============================================
+    (function() {
+      'use strict';
+      
+      const revealElements = document.querySelectorAll('.reveal, .hero-content, .hero-visual');
+      if (revealElements.length === 0) return;
+      
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { 
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+      
+      revealElements.forEach(function(element) {
+        element.style.opacity = '0';
+        element.style.transform = 'translateY(30px)';
+        element.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(element);
+      });
+    })();
+  </script>
+</body>
+</html>
+

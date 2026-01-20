@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Developer Portfolio | Studio-grade Experience</title>
+  <script>
+    // Permanent dark theme - no switching
+    document.documentElement.classList.add('theme-preload');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-base text-body">
+  <div class="animated-bg" aria-hidden="true">
+    <div class="gradient-layer layer-1"></div>
+    <div class="gradient-layer layer-2"></div>
+    <div class="gradient-layer layer-3"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <nav class="main-nav" id="topNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero" aria-label="Home">
+        <span class="logo-name">Jonathan Smith</span>
+        <span class="logo-title">Frontend Developer</span>
+      </a>
+      
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#hero" data-section="hero">Home</a></li>
+          <li><a class="nav-link" href="#work" data-section="work">Projects</a></li>
+          <li><a class="nav-link" href="#skills" data-section="skills">About</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero py-5 py-lg-6 container" id="hero">
+      <div class="row align-items-center gy-5 position-relative overflow-hidden">
+        <div class="parallax-layer layer-1" aria-hidden="true"></div>
+        <div class="parallax-layer layer-2" aria-hidden="true"></div>
+        <div class="col-lg-7 position-relative">
+          <p class="text-uppercase ls-2 text-muted mb-3 reveal">Frontend Developer · UI-First</p>
+          <h1 class="display-4 fw-bold lh-tight mb-3 text-white reveal delay-1">
+            I build digital experiences with <span class="accent-underline">clarity</span> and <span class="accent-underline">confidence</span>.
+          </h1>
+          <p class="fs-5 text-secondary mb-4 reveal delay-2">Premium interfaces crafted with HTML5, CSS3, Bootstrap 5, and Vanilla JS—designed to convert, perform, and feel unmistakably polished.</p>
+          <div class="d-flex flex-wrap align-items-center gap-3 reveal delay-3">
+            <a class="btn btn-accent btn-lg rounded-pill" href="#work">View Projects</a>
+            <a class="btn btn-outline-light btn-lg rounded-pill" href="#contact">Book a build</a>
+            <div class="typewriter text-muted small" aria-live="polite">I deliver <span id="typeTarget"></span></div>
+          </div>
+          <div class="d-flex flex-wrap gap-3 mt-4 text-muted small reveal delay-4">
+            <span class="badge rounded-pill bg-soft">Pixel-Perfect UI</span>
+            <span class="badge rounded-pill bg-soft">Micro-interactions</span>
+            <span class="badge rounded-pill bg-soft">Design Systems</span>
+            <span class="badge rounded-pill bg-soft">Performance</span>
+          </div>
+          <div class="impact-strip mt-4 reveal delay-5">
+            <div>
+              <p class="text-muted small mb-1">Performance Uplift</p>
+              <p class="h4 fw-semibold text-white mb-0">+38%</p>
+            </div>
+            <div>
+              <p class="text-muted small mb-1">Accessibility</p>
+              <p class="h4 fw-semibold text-white mb-0">AA / 95+ audits</p>
+            </div>
+            <div>
+              <p class="text-muted small mb-1">Ship Speed</p>
+              <p class="h4 fw-semibold text-white mb-0">Sprint-ready UI</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 position-relative reveal delay-2">
+          <div class="feature-panel shadow-lg rounded-4 p-4 bg-panel hero-panel">
+            <div class="ratio ratio-4x3 rounded-3 overflow-hidden mb-3">
+              <video class="img-fluid object-cover" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1522199670076-2852f80289c7?auto=format&fit=crop&w=900&q=80">
+                <source src="https://cdn.coverr.co/videos/coverr-geometric-vision-1701/1080p.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p class="text-secondary mb-2 small d-flex align-items-center gap-2"><span class="ping"></span> Live concept</p>
+            <h5 class="fw-semibold text-white mb-2">SaaS Dashboard Revamp</h5>
+            <p class="mb-0 text-muted small">Rebuilt UI architecture, clarified hierarchy, improved conversions with purposeful motion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6 border-top border-light-subtle" id="work">
+      <div class="container-fluid px-lg-5">
+        <header class="project-section-header mb-5 reveal">
+          <p class="text-uppercase ls-2 text-muted small mb-2">Work</p>
+          <h2 class="display-6 fw-bold text-white mb-3">Selected Projects</h2>
+          <p class="text-muted mb-0 fs-5">Real-world frontend work—from problem to shipped solution.</p>
+        </header>
+
+        <div class="projects-list">
+          <!-- Project 1: Ecommerce Experience -->
+          <article class="project-item reveal" data-layout="left" data-project='{"title":"Ecommerce Experience","summary":"High-converting storefront with structured storytelling.","impact":["+24% conversion","Core Web Vitals green","ARIA labels"],"problem":"Cluttered catalog and slow cart drop-offs.","insight":"Users needed fewer choices per view and clearer CTAs.","decision":"Created modular cards, simplified nav, and progressive disclosure.","result":"Conversion up 24%, bounce down 11%."}'>
+            <div class="project-row">
+              <figure class="project-visual">
+                <div class="project-image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1400&q=80" alt="Ecommerce redesign interface" loading="lazy">
+                  <div class="project-gradient-overlay"></div>
+                </div>
+              </figure>
+              <div class="project-content">
+                <span class="project-index text-muted">01</span>
+                <h3 class="project-title">Ecommerce Experience</h3>
+                <div class="project-meta">
+                  <span class="meta-item">Problem</span>
+                  <p class="project-description">Cluttered catalog with high cart abandonment. Users felt overwhelmed by choice and unclear CTAs led to drop-offs.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Solution</span>
+                  <p class="project-description">Simplified catalog view with progressive disclosure, clearer navigation hierarchy, and focused product cards with intentional spacing.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Impact</span>
+                  <p class="project-impact">+24% conversion · Core Web Vitals green · Full ARIA support</p>
+                </div>
+                <div class="project-tech">
+                  <span class="tech-label">Stack:</span>
+                  <span class="tech-item">HTML5</span>
+                  <span class="tech-item">CSS3</span>
+                  <span class="tech-item">Bootstrap 5</span>
+                  <span class="tech-item">Vanilla JS</span>
+                </div>
+                <div class="project-actions">
+                  <a href="#" class="project-link" data-modal-trigger>View Case Study →</a>
+                  <a href="https://github.com" class="project-link secondary" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: SaaS Dashboard -->
+          <article class="project-item reveal" data-layout="right" data-project='{"title":"SaaS Dashboard","summary":"Data-dense UI with crisp hierarchy.","impact":["+18% task speed","Keyboard-first","95+ accessibility"],"problem":"Legacy tables hid key signals.","insight":"Users skim KPIs then drill fast.","decision":"Tokenized spacing/typography and focus states.","result":"Faster flows, clearer KPIs."}'>
+            <div class="project-row">
+              <figure class="project-visual">
+                <div class="project-image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" alt="SaaS dashboard interface" loading="lazy">
+                  <div class="project-gradient-overlay"></div>
+                </div>
+              </figure>
+              <div class="project-content">
+                <span class="project-index text-muted">02</span>
+                <h3 class="project-title">SaaS Dashboard Revamp</h3>
+                <div class="project-meta">
+                  <span class="meta-item">Problem</span>
+                  <p class="project-description">Data-dense dashboard with poor hierarchy. Key metrics buried in legacy tables, slowing down user decision-making.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Solution</span>
+                  <p class="project-description">Rebuilt with tokenized design system—clear spacing scale, crisp typography hierarchy, keyboard-first interactions, and guided empty states.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Impact</span>
+                  <p class="project-impact">+18% task completion speed · 95+ accessibility audits · Keyboard-friendly flows</p>
+                </div>
+                <div class="project-tech">
+                  <span class="tech-label">Stack:</span>
+                  <span class="tech-item">Design Systems</span>
+                  <span class="tech-item">Bootstrap 5</span>
+                  <span class="tech-item">Micro-interactions</span>
+                  <span class="tech-item">ARIA</span>
+                </div>
+                <div class="project-actions">
+                  <a href="#" class="project-link" data-modal-trigger>View Case Study →</a>
+                  <a href="https://github.com" class="project-link secondary" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Marketing Site -->
+          <article class="project-item reveal" data-layout="left" data-project='{"title":"Marketing Launch Site","summary":"Conversion-focused website that moved value above the fold.","impact":["SEO +12","Faster LCP","-40% bounce","3x leads"],"problem":"Messaging buried below fold. Users bounced before understanding value.","insight":"Users respond to immediate clarity, early social proof, and progressive storytelling.","decision":"Hero clarity, sticky CTA, progressive story flow, testimonials above fold.","result":"SEO +12 positions, 40% bounce reduction, 3x qualified leads, 30% conversion increase."}'>
+            <div class="project-row">
+              <figure class="project-visual">
+                <div class="project-image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80" alt="Marketing launch site showing conversion-focused design" loading="lazy">
+                  <div class="project-gradient-overlay"></div>
+                </div>
+              </figure>
+              <div class="project-content">
+                <span class="project-index text-muted">03</span>
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <h3 class="project-title mb-0">Marketing Launch Site</h3>
+                  <span class="badge badge-impact">Featured</span>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Problem</span>
+                  <p class="project-description">Critical messaging hidden below the fold. Users bounced before understanding the value proposition or seeing social proof. High traffic but poor conversion.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Solution</span>
+                  <p class="project-description">Complete UX overhaul: value proposition above fold, sticky CTAs, progressive storytelling (Problem → Solution → Proof → Impact), and early testimonials with real metrics.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Impact</span>
+                  <p class="project-impact">SEO rank +12 positions · LCP 1.2s · 40% bounce reduction · 3x qualified leads · 30% conversion increase</p>
+                </div>
+                <div class="project-tech">
+                  <span class="tech-label">Stack:</span>
+                  <span class="tech-item">Mobile-First Responsive</span>
+                  <span class="tech-item">SEO-Optimized</span>
+                  <span class="tech-item">Performance (98 score)</span>
+                  <span class="tech-item">WCAG 2.1 AA</span>
+                </div>
+                <div class="project-actions">
+                  <a href="marketing-launch.html" class="project-link">
+                    View Full Case Study →
+                  </a>
+                  <a href="#" class="project-link secondary" data-modal-trigger>Quick Overview</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Product Launch Demo (Live Site) -->
+          <article class="project-item reveal" data-layout="right" data-project='{"title":"FlowMetrics Product Launch","summary":"Live product demo showcasing conversion-focused SaaS marketing.","impact":["Real-time analytics","Modern SaaS UI","High-converting flow"],"problem":"Need to demonstrate product launch website skills.","insight":"Live demos are more impressive than descriptions.","decision":"Build full product site with real marketing strategies.","result":"Complete launch site with sticky CTAs, social proof, and conversion flow."}'>
+            <div class="project-row">
+              <figure class="project-visual">
+                <div class="project-image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" alt="FlowMetrics product launch demo interface" loading="lazy">
+                  <div class="project-gradient-overlay"></div>
+                </div>
+              </figure>
+              <div class="project-content">
+                <span class="project-index text-muted">04</span>
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <h3 class="project-title mb-0">FlowMetrics - Product Launch Demo</h3>
+                  <span class="badge badge-impact">🚀 Live Demo</span>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Objective</span>
+                  <p class="project-description">Build a fully functional SaaS product launch website that demonstrates conversion-focused design, clear value communication, and strategic marketing execution.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Approach</span>
+                  <p class="project-description">Modern product site with above-fold value prop, problem-solution flow, sticky CTAs, early social proof, and mobile-first responsive design.</p>
+                </div>
+                <div class="project-meta">
+                  <span class="meta-item">Features</span>
+                  <p class="project-impact">Sticky navigation with CTA · Real-time product demo · 3-step onboarding · Testimonials · Feature showcase · Professional SaaS aesthetic</p>
+                </div>
+                <div class="project-tech">
+                  <span class="tech-label">Stack:</span>
+                  <span class="tech-item">Product Marketing</span>
+                  <span class="tech-item">Conversion Design</span>
+                  <span class="tech-item">Mobile-First</span>
+                  <span class="tech-item">Micro-interactions</span>
+                </div>
+                <div class="project-actions">
+                  <a href="product-launch-demo.html" class="project-link" target="_blank">
+                    View Live Product Demo →
+                  </a>
+                  <a href="#" class="project-link secondary" data-modal-trigger>About This Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6" id="cases">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6 reveal">
+            <p class="text-uppercase ls-2 text-muted small mb-2">Case Study</p>
+            <h2 class="fw-semibold text-white mb-3">Problem → Insight → Decision → Result</h2>
+            <p class="text-secondary mb-4">A dashboard overhaul with measurable uplift, expressed as a narrative. Animated metrics bring the impact forward.</p>
+            <div class="case-steps d-grid gap-3">
+              <div class="stacked-card bg-panel p-3 rounded-4 shadow-sm">
+                <p class="text-muted small mb-1">Problem</p>
+                <p class="text-white mb-0">Dense tables hid KPIs and slowed decision-making.</p>
+              </div>
+              <div class="stacked-card bg-panel p-3 rounded-4 shadow-sm">
+                <p class="text-muted small mb-1">Insight</p>
+                <p class="text-white mb-0">Users scan key signals first, then dive. Clarity beats volume.</p>
+              </div>
+              <div class="stacked-card bg-panel p-3 rounded-4 shadow-sm">
+                <p class="text-muted small mb-1">Decision</p>
+                <p class="text-white mb-0">Tokenized grids, progressive disclosure, motion cues, and keyboard-first patterns.</p>
+              </div>
+              <div class="stacked-card bg-panel p-3 rounded-4 shadow-sm">
+                <p class="text-muted small mb-1">Result</p>
+                <p class="text-white mb-0">Task speed up 18%, misclicks down, adoption up.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 ms-lg-auto reveal delay-1">
+            <div class="feature-panel bg-panel rounded-4 p-4 shadow-lg">
+              <h6 class="text-uppercase text-muted ls-2 mb-3">Impact Metrics</h6>
+              <div class="metrics-grid">
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Conversion</span>
+                    <span class="text-white fw-semibold" data-count="32">0%</span>
+                  </div>
+                  <div class="progress metric-bar" data-progress="82"><span></span></div>
+                </div>
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Task Speed</span>
+                    <span class="text-white fw-semibold" data-count="18">0%</span>
+                  </div>
+                  <div class="progress metric-bar" data-progress="65"><span></span></div>
+                </div>
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Accessibility</span>
+                    <span class="text-white fw-semibold" data-count="95">0</span>
+                  </div>
+                  <div class="progress metric-bar" data-progress="95"><span></span></div>
+                </div>
+              </div>
+              <div class="before-after mt-4">
+                <div>
+                  <p class="text-muted small mb-1">Before</p>
+                  <div class="before-card">Scattered signals, inconsistent spacing, low clarity.</div>
+                </div>
+                <div>
+                  <p class="text-muted small mb-1">After</p>
+                  <div class="after-card">Guided flows, crisp hierarchy, responsive & accessible.</div>
+                </div>
+              </div>
+              <div class="mt-3 d-flex gap-2 flex-wrap">
+                <span class="badge badge-impact">Performance</span>
+                <span class="badge badge-impact">Conversion</span>
+                <span class="badge badge-impact">Accessibility</span>
+                <span class="badge badge-impact">System Thinking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6 border-top border-light-subtle" id="skills">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-4">
+          <div>
+            <p class="text-uppercase ls-2 text-muted small mb-1">Expertise</p>
+            <h2 class="fw-semibold text-white mb-0">Skills & Tools</h2>
+            <p class="text-secondary mb-0">Interactive rings with quick filters to show where I’m strongest.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2" role="group" aria-label="Skill filters" id="skillFilters">
+            <button class="btn btn-filter active" data-skill-filter="all">All</button>
+            <button class="btn btn-filter" data-skill-filter="frontend">Frontend</button>
+            <button class="btn btn-filter" data-skill-filter="systems">Systems</button>
+            <button class="btn btn-filter" data-skill-filter="delivery">Delivery</button>
+          </div>
+        </div>
+        <div class="row g-4" id="skillGrid">
+          <div class="col-md-4 reveal" data-skill="frontend">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="92"><span>92%</span></div>
+              <h5 class="text-white mt-3 mb-2">Interface Engineering</h5>
+              <p class="text-muted small mb-0">Semantic HTML5, CSS3 architecture, responsive grids, component systems.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal delay-1" data-skill="frontend">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="88"><span>88%</span></div>
+              <h5 class="text-white mt-3 mb-2">Interaction & Motion</h5>
+              <p class="text-muted small mb-0">Micro-interactions, easing, scroll-linked cues, accessibility-friendly motion.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal delay-2" data-skill="systems">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="84"><span>84%</span></div>
+              <h5 class="text-white mt-3 mb-2">Design Systems</h5>
+              <p class="text-muted small mb-0">Tokens, grids, typography scales, documentation, reusable patterns.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal" data-skill="delivery">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="86"><span>86%</span></div>
+              <h5 class="text-white mt-3 mb-2">Performance</h5>
+              <p class="text-muted small mb-0">Core Web Vitals, lazy loading, prefetch, lightweight vanilla JS.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal delay-1" data-skill="systems">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="80"><span>80%</span></div>
+              <h5 class="text-white mt-3 mb-2">Accessibility</h5>
+              <p class="text-muted small mb-0">Keyboard flows, ARIA, contrast, reduced-motion friendly animations.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal delay-2" data-skill="delivery">
+            <div class="skill-card bg-panel p-4 rounded-4 shadow-sm">
+              <div class="ring" data-ring="90"><span>90%</span></div>
+              <h5 class="text-white mt-3 mb-2">Delivery & Handoff</h5>
+              <p class="text-muted small mb-0">Docs, prototypes, code snippets, stakeholder-ready demos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6" id="lab">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6 reveal">
+            <p class="text-uppercase ls-2 text-muted small mb-1">Live Feed</p>
+            <h2 class="fw-semibold text-white mb-2">Latest GitHub & Posts</h2>
+            <p class="text-secondary mb-3">Lightweight JSON-driven feed to surface recent repos and articles.</p>
+            <div class="live-feed" id="repoFeed"></div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <p class="text-uppercase ls-2 text-muted small mb-1">Thinking</p>
+            <h2 class="fw-semibold text-white mb-2">Micro Case Notes</h2>
+            <p class="text-secondary mb-3">Snapshots of decisions, code snippets, and prototypes.</p>
+            <div class="live-feed" id="postFeed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6 border-top border-light-subtle" id="testimonials">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-4">
+          <div>
+            <p class="text-uppercase ls-2 text-muted small mb-1">Proof</p>
+            <h2 class="fw-semibold text-white mb-0">Testimonials & Impact</h2>
+          </div>
+          <div class="d-flex gap-2">
+            <button class="btn btn-filter" id="prevTestimonial" aria-label="Previous testimonial">‹</button>
+            <button class="btn btn-filter" id="nextTestimonial" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+        <div class="testimonial carousel" id="testimonialCarousel" aria-live="polite"></div>
+        <div class="logo-row mt-4" id="logoRow"></div>
+      </div>
+    </section>
+
+    <section class="py-5 py-lg-6" id="contact">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-6 reveal">
+            <p class="text-uppercase ls-2 text-muted small mb-1">Contact</p>
+            <h2 class="fw-semibold text-white mb-2">Let’s build something premium</h2>
+            <p class="text-secondary mb-4">Quick drawer CTA, validated form, and a mailto fallback so reaching out is effortless.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-accent rounded-pill" href="mailto:hello@jsmith.dev?subject=Project%20Inquiry&body=Hi%20JS,%20let%E2%80%99s%20discuss%20a%20project." id="mailtoFallback">Email me</a>
+              <button class="btn btn-outline-light rounded-pill" id="copyEmail" type="button">Copy email</button>
+            </div>
+          </div>
+          <div class="col-lg-5 ms-lg-auto reveal delay-1">
+            <div class="feature-panel bg-panel rounded-4 p-4 shadow-lg">
+              <h6 class="text-uppercase text-muted ls-2 mb-3">Project Fit</h6>
+              <form class="needs-validation" novalidate id="contactForm">
+                <div class="mb-3">
+                  <label class="form-label text-white" for="name">Name</label>
+                  <input class="form-control bg-input border-0" id="name" name="name" type="text" required placeholder="Your name">
+                  <div class="invalid-feedback">Please share your name.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label text-white" for="email">Email</label>
+                  <input class="form-control bg-input border-0" id="email" name="email" type="email" required placeholder="you@example.com">
+                  <div class="invalid-feedback">Enter a valid email.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label text-white" for="project">Project</label>
+                  <textarea class="form-control bg-input border-0" id="project" name="project" rows="3" required placeholder="Tell me about your goals"></textarea>
+                  <div class="invalid-feedback">A short project note helps.</div>
+                </div>
+                <button class="btn btn-accent w-100" type="submit">Send message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CTA Removed -->
+  <!--button class="cta-fab" id="ctaFab" aria-expanded="false" aria-controls="ctaDrawer">Let’s talk</button>
+  <aside class="cta-drawer" id="ctaDrawer" aria-hidden="true">
+    <div class="drawer-header d-flex justify-content-between align-items-center mb-3">
+      <h6 class="text-white mb-0">Start a project</h6>
+      <button class="btn btn-sm btn-filter" id="closeDrawer" aria-label="Close">×</button>
+    </div>
+    <p class="text-muted small">Share a quick note and I’ll respond within 24h.</p>
+    <form class="needs-validation" novalidate id="drawerForm">
+      <div class="mb-2">
+        <label class="form-label text-white" for="drawerEmail">Email</label>
+        <input class="form-control bg-input border-0" id="drawerEmail" type="email" required placeholder="you@example.com">
+        <div class="invalid-feedback">Email required</div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label text-white" for="drawerNote">Project note</label>
+        <textarea class="form-control bg-input border-0" id="drawerNote" rows="2" required placeholder="Dashboard revamp, landing page, etc."></textarea>
+        <div class="invalid-feedback">Add a brief note</div>
+      </div>
+      <button class="btn btn-accent w-100" type="submit">Send</button>
+    </form>
+  </aside-->
+
+  <!-- Live Chat Button & Panel -->
+  <button class="chat-button" id="chatButton" type="button" aria-label="Open chat" aria-expanded="false" aria-controls="chatPanel">
+    <svg class="chat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <svg class="chat-close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+
+  <aside class="chat-panel" id="chatPanel" aria-hidden="true" role="dialog" aria-labelledby="chatPanelTitle">
+    <div class="chat-header">
+      <div>
+        <h6 class="text-white mb-1" id="chatPanelTitle">Let's Connect</h6>
+        <p class="text-muted small mb-0">I typically respond within a few hours</p>
+      </div>
+      <button class="chat-panel-close" id="chatPanelClose" type="button" aria-label="Close chat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="chat-body">
+      <div class="chat-message-received">
+        <p class="mb-0">Hi! I'm Jonathan. Thanks for visiting my portfolio. How can I help you today?</p>
+        <span class="chat-time">Just now</span>
+      </div>
+      <div class="chat-quick-actions">
+        <button class="chat-quick-btn" data-message="I'd like to discuss a project">💼 Discuss a project</button>
+        <button class="chat-quick-btn" data-message="Tell me about your experience">📚 Your experience</button>
+        <button class="chat-quick-btn" data-message="What's your availability?">📅 Availability</button>
+      </div>
+    </div>
+    <div class="chat-footer">
+      <form class="chat-form" id="chatForm">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." aria-label="Chat message">
+        <button type="submit" class="chat-send" aria-label="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <footer class="py-4 border-top border-light-subtle">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <span class="text-muted small">Frontend Developer · UI-focused · Studio-grade delivery</span>
+      <div class="d-flex gap-3">
+        <a class="link-accent small" href="mailto:hello@jsmith.dev">hello@jsmith.dev</a>
+        <a class="link-accent small" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="link-accent small" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-panel text-body">
+        <div class="modal-header border-0">
+          <div>
+            <p class="text-muted small mb-1">Case Layered Detail</p>
+            <h5 class="modal-title text-white" id="projectModalLabel">Project</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary" id="projectSummary"></p>
+          <div class="row g-3 mt-3">
+            <div class="col-md-6">
+              <div class="stacked-card bg-input p-3 rounded-3 h-100">
+                <p class="text-muted small mb-1">Problem</p>
+                <p class="text-white mb-0" id="projectProblem"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="stacked-card bg-input p-3 rounded-3 h-100">
+                <p class="text-muted small mb-1">Insight</p>
+                <p class="text-white mb-0" id="projectInsight"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="stacked-card bg-input p-3 rounded-3 h-100">
+                <p class="text-muted small mb-1">Decision</p>
+                <p class="text-white mb-0" id="projectDecision"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="stacked-card bg-input p-3 rounded-3 h-100">
+                <p class="text-muted small mb-1">Result</p>
+                <p class="text-white mb-0" id="projectResult"></p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2" id="projectImpact"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

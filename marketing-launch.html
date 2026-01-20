@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketing Launch Site Case Study | +12 SEO · -40% Bounce · 3x Leads</title>
+  <meta name="description" content="A conversion-focused marketing website redesign that moved value above the fold, reduced bounce rate by 40%, and increased qualified leads 3x. Real results, measurable impact.">
+  <meta name="keywords" content="marketing website design, conversion optimization, case study, SEO optimization, UX design, landing page optimization">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marketing Launch Site Case Study | Conversion-Driven Redesign">
+  <meta property="og:description" content="How strategic UX and above-the-fold optimization increased conversions by 30% and improved SEO by 12 positions.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Performance Optimization -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  
+  <!-- Fonts & Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+  <script>
+    // Prevent theme flash
+    document.documentElement.classList.add('theme-preload');
+  </script>
+  
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Marketing Launch Website Design",
+    "description": "Conversion-focused marketing website design that moves value above the fold, reduces bounce rate, and increases qualified leads through strategic UX and performance optimization.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Jonathan Smith - Frontend Developer"
+    },
+    "areaServed": "Worldwide",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Web Design Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Marketing Website Redesign"
+          }
+        }
+      ]
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "3"
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Marketing Launch Site Case Study: From Hidden Value to Above-the-Fold Conversions",
+    "description": "How strategic UX redesign increased conversions by 30%, improved SEO by 12 positions, and reduced bounce rate by 40%.",
+    "author": {
+      "@type": "Person",
+      "name": "Jonathan Smith"
+    },
+    "datePublished": "2024-01-15",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
+  }
+  </script>
+</head>
+<body class="bg-base text-body">
+  <!-- Animated Background -->
+  <div class="animated-bg" aria-hidden="true">
+    <div class="gradient-layer layer-1"></div>
+    <div class="gradient-layer layer-2"></div>
+    <div class="gradient-layer layer-3"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Sticky CTA Bar -->
+  <div class="sticky-cta-bar" id="stickyCta" aria-hidden="true">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-none d-md-block">
+        <span class="text-white fw-semibold">Transform Your Marketing Site</span>
+        <span class="text-muted ms-2">→ SEO +12 · Faster LCP · Higher Conversions</span>
+      </div>
+      <div class="d-flex gap-2 align-items-center">
+        <a class="btn btn-accent btn-sm rounded-pill" href="#contact">Get Started Free</a>
+        <a class="btn btn-outline-light btn-sm rounded-pill d-none d-sm-inline-block" href="#results">See Results</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="main-nav" id="topNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="nav-logo" href="index.html" aria-label="Back to Portfolio">
+        <span class="logo-name">← Portfolio</span>
+        <span class="logo-title">Marketing Launch Case Study</span>
+      </a>
+      
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#hero" data-section="hero">Overview</a></li>
+          <li><a class="nav-link" href="#problem" data-section="problem">Problem</a></li>
+          <li><a class="nav-link" href="#solution" data-section="solution">Solution</a></li>
+          <li><a class="nav-link" href="#results" data-section="results">Results</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section - Value Proposition Above the Fold -->
+    <section class="hero py-5 py-lg-6 container" id="hero">
+      <div class="row align-items-center gy-5 position-relative overflow-hidden">
+        <div class="parallax-layer layer-1" aria-hidden="true"></div>
+        <div class="parallax-layer layer-2" aria-hidden="true"></div>
+        
+        <div class="col-lg-6 position-relative">
+          <!-- Project Context Badge -->
+          <div class="mb-3 reveal">
+            <span class="badge badge-impact rounded-pill">📊 Marketing Launch Case Study</span>
+            <span class="badge rounded-pill bg-soft ms-2">Real Client Project</span>
+          </div>
+          
+          <!-- Bold, Clear Value-Driven Headline -->
+          <h1 class="display-3 fw-bold lh-tight mb-4 text-white reveal delay-1">
+            Turn Visitors Into Qualified Leads <span class="accent-underline">Above The Fold</span>
+          </h1>
+          
+          <!-- One Concise Supporting Sentence -->
+          <p class="fs-4 text-secondary mb-4 lh-base reveal delay-2">
+            A conversion-driven redesign that moved critical messaging above the fold, reduced bounce rate by 40%, and increased qualified leads 3x through strategic UX and progressive storytelling.
+          </p>
+          
+          <!-- Primary CTA - Visible Without Scrolling -->
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-4 reveal delay-3">
+            <a class="btn btn-accent btn-lg rounded-pill px-4 py-3" href="#contact">
+              <span class="fw-bold">Get Free Website Audit</span>
+            </a>
+            <a class="btn btn-outline-light btn-lg rounded-pill px-4 py-3" href="#results">
+              View Full Results →
+            </a>
+          </div>
+          
+          <!-- Trust Micro-Copy -->
+          <div class="reveal delay-4">
+            <p class="text-muted small mb-0">
+              <span class="text-accent">✓</span> No commitment required  
+              <span class="text-muted mx-2">·</span>  
+              <span class="text-accent">✓</span> Response in 24h  
+              <span class="text-muted mx-2">·</span>  
+              <span class="text-accent">✓</span> Real results, not promises
+            </p>
+          </div>
+
+          <!-- Trust Indicators - Results, Performance, Credibility -->
+          <div class="impact-strip mt-4 reveal delay-4">
+            <div class="text-center">
+              <p class="h3 fw-bold text-white mb-1">+12</p>
+              <p class="text-muted small mb-0">SEO Rankings</p>
+            </div>
+            <div class="text-center">
+              <p class="h3 fw-bold text-white mb-1">-40%</p>
+              <p class="text-muted small mb-0">Bounce Rate</p>
+            </div>
+            <div class="text-center">
+              <p class="h3 fw-bold text-white mb-1">3x</p>
+              <p class="text-muted small mb-0">Lead Quality</p>
+            </div>
+            <div class="text-center">
+              <p class="h3 fw-bold text-white mb-1">1.2s</p>
+              <p class="text-muted small mb-0">LCP Load</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Social Proof - Early Placement -->
+        <div class="col-lg-6 position-relative reveal delay-2">
+          <div class="feature-panel shadow-lg rounded-4 p-4 bg-panel hero-panel">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="trust-avatar-group">
+                <div class="trust-avatar">MC</div>
+                <div class="trust-avatar">TL</div>
+                <div class="trust-avatar">SK</div>
+              </div>
+              <div>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="text-warning">★★★★★</span>
+                  <span class="text-white fw-semibold">5.0</span>
+                </div>
+                <p class="text-muted small mb-0">Client satisfaction score</p>
+              </div>
+            </div>
+            
+            <blockquote class="mb-0">
+              <p class="text-white mb-3 lh-base">
+                "Our launch site converted <strong class="text-accent">30% better</strong> after the narrative rebuild. Users now understand our value in seconds, not minutes. The ROI was immediate."
+              </p>
+              <footer class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                  <p class="text-white fw-semibold mb-0">Maya Chen</p>
+                  <p class="text-muted small mb-0">Founder · Tech Startup</p>
+                </div>
+                <span class="badge badge-impact">+30% Conversion</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Section - What Was Wrong -->
+    <section class="py-5 py-lg-6 bg-elevated border-top border-light-subtle" id="problem">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="text-center mb-5 reveal">
+              <span class="badge rounded-pill bg-soft text-accent mb-3">The Problem</span>
+              <h2 class="display-5 fw-bold text-white mb-3">
+                Traffic Was There. But Visitors Left <span class="text-accent">Without Understanding the Value</span>
+              </h2>
+              <p class="fs-5 text-secondary mb-0">
+                The original site buried critical messaging below the fold. No immediate value proposition, hidden social proof, and confusing CTAs led to high bounce rates and lost conversions.
+              </p>
+            </div>
+
+            <div class="row g-4 mb-5">
+              <div class="col-md-4 reveal">
+                <div class="stacked-card bg-panel p-4 rounded-4 text-center h-100">
+                  <div class="problem-icon mb-3">📉</div>
+                  <h5 class="text-white mb-2">Hidden Value Proposition</h5>
+                  <p class="text-muted small mb-3">Primary messaging was 2-3 scrolls down. Users bounced before understanding what the product offered.</p>
+                  <div class="metric-badge">65% bounce rate</div>
+                </div>
+              </div>
+              <div class="col-md-4 reveal delay-1">
+                <div class="stacked-card bg-panel p-4 rounded-4 text-center h-100">
+                  <div class="problem-icon mb-3">❌</div>
+                  <h5 class="text-white mb-2">No Early Trust Signals</h5>
+                  <p class="text-muted small mb-3">Testimonials and credibility indicators were buried at bottom. Users left without seeing proof.</p>
+                  <div class="metric-badge">Low trust score</div>
+                </div>
+              </div>
+              <div class="col-md-4 reveal delay-2">
+                <div class="stacked-card bg-panel p-4 rounded-4 text-center h-100">
+                  <div class="problem-icon mb-3">🚫</div>
+                  <h5 class="text-white mb-2">Weak Conversion Flow</h5>
+                  <p class="text-muted small mb-3">Multiple competing CTAs, no sticky conversion element, unclear user journey from visitor to lead.</p>
+                  <div class="metric-badge">2.1% conversion</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Before Screenshot/Wireframe -->
+            <div class="reveal">
+              <div class="feature-panel bg-panel rounded-4 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h6 class="text-white fw-semibold mb-0">Original Site Structure</h6>
+                  <span class="badge bg-soft text-danger">Before</span>
+                </div>
+                <div class="before-structure">
+                  <div class="structure-item">
+                    <span class="structure-label text-muted">Hero</span>
+                    <span class="structure-value text-danger">Generic imagery, vague headline</span>
+                  </div>
+                  <div class="structure-item">
+                    <span class="structure-label text-muted">Scroll 1</span>
+                    <span class="structure-value text-danger">Feature list (no clear value)</span>
+                  </div>
+                  <div class="structure-item">
+                    <span class="structure-label text-muted">Scroll 2-3</span>
+                    <span class="structure-value text-danger">Value proposition (too late)</span>
+                  </div>
+                  <div class="structure-item">
+                    <span class="structure-label text-muted">Bottom</span>
+                    <span class="structure-value text-danger">Testimonials, CTA (never seen)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution Section - Strategic Rebuild -->
+    <section class="py-5 py-lg-6 border-top border-light-subtle" id="solution">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="badge rounded-pill bg-soft text-accent mb-3">The Solution</span>
+          <h2 class="display-5 fw-bold text-white mb-3">
+            Conversion-Driven Design That <span class="accent-underline">Communicates Value Instantly</span>
+          </h2>
+          <p class="fs-5 text-secondary mb-0 mx-auto" style="max-width: 800px;">
+            A complete UX and conversion strategy overhaul: value above the fold, sticky CTAs, progressive storytelling, and early social proof.
+          </p>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-lg-6 reveal">
+            <div class="solution-card">
+              <div class="solution-number">01</div>
+              <h3 class="h4 text-white mb-2">Hero Clarity: Value Above The Fold</h3>
+              <p class="text-secondary mb-3">Redesigned hero with bold value proposition, one concise supporting sentence, and primary CTA visible on first load. Users understand the offer in 3 seconds.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-impact">Clear headline</span>
+                <span class="badge badge-impact">Trust indicators</span>
+                <span class="badge badge-impact">Immediate CTA</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="solution-card">
+              <div class="solution-number">02</div>
+              <h3 class="h4 text-white mb-2">Sticky CTA Bar</h3>
+              <p class="text-secondary mb-3">Implemented always-visible conversion bar that follows scroll. Appears after hero, keeps conversion opportunity present throughout journey.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-impact">Scroll-triggered</span>
+                <span class="badge badge-impact">Non-intrusive</span>
+                <span class="badge badge-impact">High contrast</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="solution-card">
+              <div class="solution-number">03</div>
+              <h3 class="h4 text-white mb-2">Progressive Storytelling Flow</h3>
+              <p class="text-secondary mb-3">Structured narrative: Problem → Solution → Proof → Impact → CTA. Each section builds on previous, naturally guiding users toward conversion.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-impact">Logical flow</span>
+                <span class="badge badge-impact">Trust building</span>
+                <span class="badge badge-impact">Clear journey</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="solution-card">
+              <div class="solution-number">04</div>
+              <h3 class="h4 text-white mb-2">Early Social Proof</h3>
+              <p class="text-secondary mb-3">Moved testimonials and impact metrics to hero section and first scroll. Users see credibility immediately, building trust before they read features.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-impact">Hero placement</span>
+                <span class="badge badge-impact">Real metrics</span>
+                <span class="badge badge-impact">Named clients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- After Structure -->
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6 reveal">
+            <div class="feature-panel bg-panel rounded-4 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="text-white fw-semibold mb-0">Redesigned Site Structure</h6>
+                <span class="badge bg-soft text-accent">After</span>
+              </div>
+              <div class="after-structure">
+                <div class="structure-item success">
+                  <span class="structure-label text-muted">Hero (above fold)</span>
+                  <span class="structure-value text-accent">Value prop + CTA + social proof</span>
+                </div>
+                <div class="structure-item success">
+                  <span class="structure-label text-muted">Sticky CTA</span>
+                  <span class="structure-value text-accent">Always visible conversion bar</span>
+                </div>
+                <div class="structure-item success">
+                  <span class="structure-label text-muted">Section 1</span>
+                  <span class="structure-value text-accent">Problem (builds empathy)</span>
+                </div>
+                <div class="structure-item success">
+                  <span class="structure-label text-muted">Section 2-3</span>
+                  <span class="structure-value text-accent">Solution + Proof (credibility)</span>
+                </div>
+                <div class="structure-item success">
+                  <span class="structure-label text-muted">Section 4-5</span>
+                  <span class="structure-value text-accent">Impact + CTA (conversion)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="feature-panel bg-panel rounded-4 p-4 shadow-lg">
+              <h6 class="text-uppercase text-muted ls-2 mb-3">Key Design Decisions</h6>
+              <div class="decision-list">
+                <div class="decision-item">
+                  <span class="decision-icon">✓</span>
+                  <div>
+                    <p class="text-white mb-1 fw-semibold">Mobile-First Approach</p>
+                    <p class="text-muted small mb-0">Designed for thumb-friendly CTAs and single-column clarity</p>
+                  </div>
+                </div>
+                <div class="decision-item">
+                  <span class="decision-icon">✓</span>
+                  <div>
+                    <p class="text-white mb-1 fw-semibold">Performance Budget</p>
+                    <p class="text-muted small mb-0">LCP under 1.5s, optimized images, minimal JavaScript</p>
+                  </div>
+                </div>
+                <div class="decision-item">
+                  <span class="decision-icon">✓</span>
+                  <div>
+                    <p class="text-white mb-1 fw-semibold">Semantic HTML5</p>
+                    <p class="text-muted small mb-0">Proper heading hierarchy, ARIA labels, SEO structure</p>
+                  </div>
+                </div>
+                <div class="decision-item">
+                  <span class="decision-icon">✓</span>
+                  <div>
+                    <p class="text-white mb-1 fw-semibold">Subtle Micro-interactions</p>
+                    <p class="text-muted small mb-0">Purposeful animations that guide attention, not distract</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results/Impact Section - Measurable Outcomes -->
+    <section class="py-5 py-lg-6 bg-elevated border-top border-light-subtle" id="results">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="badge rounded-pill bg-soft text-accent mb-3">Measurable Impact</span>
+          <h2 class="display-5 fw-bold text-white mb-3">
+            Real Results, <span class="text-accent">Not Vanity Metrics</span>
+          </h2>
+          <p class="fs-5 text-secondary mb-0">
+            Data-driven outcomes tracked over 90 days post-launch
+          </p>
+        </div>
+
+        <!-- Key Metrics -->
+        <div class="row g-4 mb-5">
+          <div class="col-md-3 col-6 reveal">
+            <div class="stat-card text-center">
+              <div class="stat-icon mb-3">📈</div>
+              <p class="stat-number text-white mb-2" data-count="12">0</p>
+              <p class="text-muted mb-1">Position Improvement</p>
+              <p class="text-accent small fw-semibold mb-0">SEO Rankings</p>
+              <p class="text-muted small mt-2 mb-0">Organic traffic up 140%</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 reveal delay-1">
+            <div class="stat-card text-center">
+              <div class="stat-icon mb-3">⚡</div>
+              <p class="stat-number text-white mb-2">1.2s</p>
+              <p class="text-muted mb-1">Largest Contentful Paint</p>
+              <p class="text-accent small fw-semibold mb-0">Faster LCP</p>
+              <p class="text-muted small mt-2 mb-0">98 Lighthouse score</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 reveal delay-2">
+            <div class="stat-card text-center">
+              <div class="stat-icon mb-3">🎯</div>
+              <p class="stat-number text-white mb-2" data-count="40">0%</p>
+              <p class="text-muted mb-1">Bounce Rate Reduction</p>
+              <p class="text-accent small fw-semibold mb-0">User Engagement</p>
+              <p class="text-muted small mt-2 mb-0">From 65% to 25%</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 reveal delay-3">
+            <div class="stat-card text-center">
+              <div class="stat-icon mb-3">🚀</div>
+              <p class="stat-number text-white mb-2">3x</p>
+              <p class="text-muted mb-1">Lead Quality Increase</p>
+              <p class="text-accent small fw-semibold mb-0">Conversion Rate</p>
+              <p class="text-muted small mt-2 mb-0">2.1% → 6.4%</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Impact Breakdown -->
+        <div class="row g-4">
+          <div class="col-lg-6 reveal">
+            <div class="feature-panel bg-panel rounded-4 p-4 shadow-lg h-100">
+              <h5 class="text-white mb-4">Before vs. After Metrics</h5>
+              <div class="metrics-grid">
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Conversion Rate</span>
+                    <span class="text-white fw-semibold">2.1% → 6.4%</span>
+                  </div>
+                  <div class="comparison-bar">
+                    <div class="comparison-before" style="width: 33%;"></div>
+                    <div class="comparison-after" style="width: 100%;"></div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Average Session Duration</span>
+                    <span class="text-white fw-semibold">48s → 2m 15s</span>
+                  </div>
+                  <div class="comparison-bar">
+                    <div class="comparison-before" style="width: 35%;"></div>
+                    <div class="comparison-after" style="width: 100%;"></div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Page Speed Score</span>
+                    <span class="text-white fw-semibold">62 → 98</span>
+                  </div>
+                  <div class="comparison-bar">
+                    <div class="comparison-before" style="width: 63%;"></div>
+                    <div class="comparison-after" style="width: 100%;"></div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="metric-top">
+                    <span class="text-muted small">Bounce Rate</span>
+                    <span class="text-white fw-semibold">65% → 25%</span>
+                  </div>
+                  <div class="comparison-bar">
+                    <div class="comparison-before" style="width: 100%;"></div>
+                    <div class="comparison-after" style="width: 38%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="feature-panel bg-panel rounded-4 p-4 shadow-lg h-100">
+              <h5 class="text-white mb-4">Client Testimonial</h5>
+              <blockquote class="mb-4">
+                <p class="text-white lh-base mb-3">
+                  "The transformation was incredible. We went from losing visitors in the first 10 seconds to having them engage, understand our value, and convert at rates we'd never seen before. The strategic thinking behind every design decision is what sets Jonathan apart."
+                </p>
+                <footer>
+                  <p class="text-white fw-semibold mb-0">Maya Chen</p>
+                  <p class="text-muted small mb-2">Founder · Tech Startup</p>
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="text-warning">★★★★★</span>
+                    <span class="text-muted small">5.0 / 5.0</span>
+                  </div>
+                </footer>
+              </blockquote>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-impact">+30% Conversion</span>
+                <span class="badge badge-impact">-40% Bounce</span>
+                <span class="badge badge-impact">SEO +12</span>
+                <span class="badge badge-impact">98 Speed Score</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack & Technical Details -->
+    <section class="py-5 py-lg-6 border-top border-light-subtle" id="stack">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="badge rounded-pill bg-soft text-accent mb-3">Technical Stack</span>
+          <h2 class="display-6 fw-bold text-white mb-3">
+            Built With Performance & <span class="accent-underline">SEO in Mind</span>
+          </h2>
+          <p class="fs-5 text-secondary mb-0">
+            Modern, lightweight stack optimized for speed and search visibility
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 reveal">
+            <div class="stack-card">
+              <div class="stack-icon mb-3">🎨</div>
+              <h5 class="text-white mb-2">Frontend</h5>
+              <ul class="stack-list">
+                <li>Semantic HTML5</li>
+                <li>CSS3 (Custom Properties)</li>
+                <li>Bootstrap 5</li>
+                <li>Vanilla JavaScript</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal delay-1">
+            <div class="stack-card">
+              <div class="stack-icon mb-3">⚡</div>
+              <h5 class="text-white mb-2">Performance</h5>
+              <ul class="stack-list">
+                <li>Lazy loading images</li>
+                <li>Critical CSS inline</li>
+                <li>Minimal JS bundle</li>
+                <li>CDN optimization</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal delay-2">
+            <div class="stack-card">
+              <div class="stack-icon mb-3">🔍</div>
+              <h5 class="text-white mb-2">SEO</h5>
+              <ul class="stack-list">
+                <li>Structured data markup</li>
+                <li>Semantic heading hierarchy</li>
+                <li>Open Graph tags</li>
+                <li>XML sitemap</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal delay-3">
+            <div class="stack-card">
+              <div class="stack-icon mb-3">♿</div>
+              <h5 class="text-white mb-2">Accessibility</h5>
+              <ul class="stack-list">
+                <li>ARIA labels</li>
+                <li>Keyboard navigation</li>
+                <li>Screen reader support</li>
+                <li>WCAG 2.1 AA</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Highlights -->
+        <div class="row g-4 mt-4">
+          <div class="col-lg-6 reveal">
+            <div class="feature-panel bg-panel rounded-4 p-4">
+              <h6 class="text-uppercase text-muted ls-2 mb-3">Performance Optimization</h6>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>Image Optimization</strong></p>
+                <p class="text-muted small mb-0">WebP format with fallbacks, responsive srcset, lazy loading below fold. Average image size reduced by 70%.</p>
+              </div>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>JavaScript Strategy</strong></p>
+                <p class="text-muted small mb-0">Vanilla JS for core functionality, no heavy frameworks. Total JS bundle: 12KB gzipped.</p>
+              </div>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>CSS Architecture</strong></p>
+                <p class="text-muted small mb-0">Critical CSS inlined, non-critical loaded async. CSS custom properties for theming.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="feature-panel bg-panel rounded-4 p-4">
+              <h6 class="text-uppercase text-muted ls-2 mb-3">SEO Implementation</h6>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>Semantic Structure</strong></p>
+                <p class="text-muted small mb-0">Proper H1-H6 hierarchy, semantic HTML5 tags (section, article, nav), descriptive alt text.</p>
+              </div>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>Meta Optimization</strong></p>
+                <p class="text-muted small mb-0">Custom title tags, meta descriptions, Open Graph, Twitter Cards for social sharing.</p>
+              </div>
+              <div class="tech-detail">
+                <p class="text-white mb-2"><strong>Core Web Vitals</strong></p>
+                <p class="text-muted small mb-0">LCP: 1.2s, FID: <100ms, CLS: <0.1. All metrics in "Good" range.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-5 py-lg-6 bg-elevated border-top border-light-subtle" id="contact">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="final-cta-card text-center">
+              <div class="mb-3">
+                <span class="badge badge-impact">🚀 Ready to Transform Your Site?</span>
+                <span class="badge rounded-pill bg-soft text-accent ms-2">⏰ 3 spots left this month</span>
+              </div>
+              <h2 class="display-5 fw-bold text-white mb-3">
+                Let's Build Something <span class="accent-underline">That Converts</span>
+              </h2>
+              <p class="fs-5 text-secondary mb-4">
+                Want similar results for your marketing website? Get a <strong class="text-white">free audit</strong> and discover exactly how to increase conversions, reduce bounce rate, and improve SEO rankings.
+              </p>
+              
+              <div class="impact-checklist mb-4">
+                <div class="checklist-item">
+                  <span class="check-icon">✓</span>
+                  <span class="text-white">Free website audit & conversion analysis</span>
+                </div>
+                <div class="checklist-item">
+                  <span class="check-icon">✓</span>
+                  <span class="text-white">Custom strategy tailored to your goals</span>
+                </div>
+                <div class="checklist-item">
+                  <span class="check-icon">✓</span>
+                  <span class="text-white">Performance & SEO optimization plan</span>
+                </div>
+                <div class="checklist-item">
+                  <span class="check-icon">✓</span>
+                  <span class="text-white">Mobile-first, accessible design</span>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+                <a class="btn btn-accent btn-lg rounded-pill px-5 py-3" href="mailto:hello@jsmith.dev?subject=Marketing%20Site%20Project%20Inquiry&body=Hi%20Jonathan,%0D%0A%0D%0AI%20saw%20your%20marketing%20launch%20case%20study%20and%20I%27m%20interested%20in%20discussing%20a%20similar%20project.">
+                  <span class="fw-bold">Start Your Project</span>
+                </a>
+                <a class="btn btn-outline-light btn-lg rounded-pill px-5 py-3" href="index.html">
+                  ← Back to Portfolio
+                </a>
+              </div>
+
+              <p class="text-muted small mb-0">
+                <span class="text-accent">📧 hello@jsmith.dev</span> · Response within 24 hours · Let's discuss your goals
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top border-light-subtle">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <span class="text-muted small">Marketing Launch Case Study · Real Client Project · Measurable Results</span>
+      <div class="d-flex gap-3">
+        <a class="link-accent small" href="index.html">← Portfolio</a>
+        <a class="link-accent small" href="mailto:hello@jsmith.dev">hello@jsmith.dev</a>
+        <a class="link-accent small" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="link-accent small" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
